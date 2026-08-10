@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.vscode/
+.idea/
+.streamlit/
+
+# Temporary models and cache
+*.joblib
+*.pkl
+
+# Virtual environment
+env/
+venv/
+ENV/
